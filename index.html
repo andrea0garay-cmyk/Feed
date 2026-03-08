@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prototipo Web</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Comfortaa:wght@700&family=Montserrat:wght@400;500;600&family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+</head>
+
+<body>
+    <div class="curtain-parallax">
+    </div>
+    <div class="page-wrapper">
+        <div class="container">
+        <!-- Navbar -->
+        <nav class="navbar animate__animated animate__fadeInDown">
+            <div class="nav-icon-home">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+            </div>
+
+            <div class="nav-item">
+                <div class="nav-title">PORTFOLIO</div>
+                <div class="nav-subtitle">Graphic Designer</div>
+
+            </div>
+
+            <div class="nav-item" onclick="window.open('https://www.instagram.com/andreaggg___', '_blank')">
+                <div class="nav-title">andreaggg___</div>
+                <div class="nav-subtitle">Instagram Account</div>
+            </div>
+
+            <div class="nav-item">
+                <div class="nav-title">AndreaG</div>
+                <div class="nav-subtitle">Tiktok Account</div>
+            </div>
+
+            <div class="nav-icon-search">
+                <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+            </div>
+        </nav>
+
+        <!-- Main Card -->
+        <main class="main-card animate__animated animate__zoomIn animate__fast">
+            <!-- Hero Section -->
+            <div class="hero-container">
+                <div class="main-img" style="background-image: url('img/fondoooo.jpeg');" aria-label="Foto principal"></div>
+
+                <!-- Bottom Left Square -->
+                <div class="floating-sq">
+                    <img src="img/perfil3.jpeg"
+                        alt="Foto pequeña">
+                </div>
+
+                <!-- Bottom Right Pill -->
+                <div class="floating-pill">
+                    <img src="img/perfil4.jpeg"
+                        alt="Avatar">
+                    <div class="pill-text">
+                        <div class="pill-title">Andrea G.</div>
+                        <div class="pill-subtitle">Graphic Designer</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bottom Section -->
+            <div class="bottom-section">
+                <div class="circles-container">
+                    <img class="circle-img animate__animated animate__fadeInUp"
+                        src="img/ilustracion .jpeg"
+                        alt="Círculo 1">
+                    <img class="circle-img animate__animated animate__fadeInUp" style="animation-delay: 0.2s;"
+                        src="img/arterojo.jpeg"
+                        alt="Círculo 2">
+                    <img class="circle-img animate__animated animate__fadeInUp" style="animation-delay: 0.4s;"
+                        src="img/mockup.jpeg"
+                        alt="Círculo 3">
+                </div>
+
+                <div class="text-content animate__animated animate__fadeInRight animate__delay-1s">
+                    <h2>ACERCA DE MÍ</h2>
+                    <p>Mi mundo gira en torno al arte,
+explorando diversas técnicas de pintura y estilos
+digitales llevando cada trazo a contar una historia
+única.¡Bienvenidos a mi
+portafolio donde cada pieza tiene un pedacito de
+mi esencia!.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+    </div>
+</body>
+
+</html>
