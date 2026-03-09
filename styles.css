@@ -31,7 +31,7 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    box-shadow: 0 10px 40px rgba(0,0,0,0.6);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
 }
 
 .container {
@@ -142,9 +142,17 @@ body {
 }
 
 @keyframes floatElement {
-    0% { transform: translateY(0px); }
-    50% { transform: translateY(-10px); }
-    100% { transform: translateY(0px); }
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
 }
 
 .floating-sq {
@@ -269,11 +277,17 @@ body {
     font-weight: 500;
 }
 
+/* Responsive Styles for Tablets (max-width: 850px) */
 @media (max-width: 850px) {
     .navbar {
         flex-direction: column;
         gap: 15px;
         border-radius: 20px;
+    }
+
+    .nav-item {
+        align-items: center;
+        text-align: center;
     }
 
     .bottom-section {
@@ -302,5 +316,79 @@ body {
 
     .main-img {
         height: 350px;
+    }
+}
+
+/* Responsive Styles for Mobile (max-width: 500px) */
+@media (max-width: 500px) {
+    .page-wrapper {
+        padding: 20px 10px;
+    }
+
+    .main-card {
+        padding: 20px;
+        gap: 40px;
+    }
+
+    .curtain-parallax {
+        background-attachment: scroll;
+        height: 60vh;
+    }
+
+    .navbar {
+        padding: 20px;
+    }
+
+    .main-img {
+        background-attachment: scroll;
+        height: 220px;
+        border-radius: 15px;
+    }
+
+    .floating-sq {
+        width: 90px;
+        height: 90px;
+        left: 10px;
+        bottom: -15px;
+        padding: 8px;
+        border-radius: 15px;
+    }
+
+    .floating-pill {
+        right: 10px;
+        bottom: -15px;
+        padding: 5px 12px 5px 5px;
+        gap: 8px;
+    }
+
+    .floating-pill img {
+        width: 35px;
+        height: 35px;
+    }
+
+    .pill-title {
+        font-size: 0.8rem;
+    }
+
+    .pill-subtitle {
+        font-size: 0.6rem;
+    }
+
+    .circle-img {
+        width: 75px;
+        height: 75px;
+    }
+
+    .text-content {
+        padding-top: 5px;
+    }
+
+    .text-content h2 {
+        font-size: 1.8rem;
+        margin-bottom: 10px;
+    }
+
+    .text-content p {
+        font-size: 0.95rem;
     }
 }
